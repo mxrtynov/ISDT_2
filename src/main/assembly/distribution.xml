@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<assembly xmlns="http://maven.apache.org/ASSEMBLY/2.1.1"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/ASSEMBLY/2.1.1 http://maven.apache.org/xsd/assembly-2.1.1.xsd">
+    <id>distribution</id>
+    <formats>
+        <format>zip</format>
+    </formats>
+    <baseDirectory>${project.artifactId}</baseDirectory>
+
+    <fileSets>
+        <!-- Includes the executable jar -->
+        <fileSet>
+            <directory>${project.basedir}/cli-module/target</directory>
+            <outputDirectory>/</outputDirectory>
+            <includes>
+                <include>${project.artifactId}-*-SNAPSHOT.jar</include>
+            </includes>
+        </fileSet>
+        <!-- Includes the core module jar -->
+        <fileSet>
+            <directory>${project.basedir}/core-module/target</directory>
+            <outputDirectory>/</outputDirectory>
+            <includes>
+                <include>core-module-*-SNAPSHOT.jar</include>
+            </includes>
+        </fileSet>
+        <!-- Includes the dependencies -->
+        <fileSet>
+            <directory>${project.basedir}/cli-module/target/dependency</directory>
+            <outputDirectory>/lib</outputDirectory>
+            <includes>
+                <include>*.jar</include>
+            </includes>
+        </fileSet>
+    </fileSets>
+</assembly>
