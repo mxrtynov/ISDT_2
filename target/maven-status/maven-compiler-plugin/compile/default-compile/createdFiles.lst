@@ -1,0 +1,12 @@
+org\example\app\db\AppProperties.class
+org\example\app\UI\AlbumTableModel.class
+org\example\app\model\Artist.class
+org\example\app\DAO\DatabaseConnection.class
+org\example\app\Main.class
+org\example\app\model\Song.class
+org\example\app\UI\SongTableModel.class
+org\example\app\DAO\AlbumDAO.class
+org\example\app\UI\MusicCollectionApp.class
+org\example\app\DAO\SongDAO.class
+org\example\app\Main$1.class
+org\example\app\model\Album.class
